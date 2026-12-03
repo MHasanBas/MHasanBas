@@ -141,14 +141,40 @@ Badges from https://github.com/Ileriayo/markdown-badges
 
 ### Top Repositories
 
-<div align="center" style="display: flex; justify-content: space-evenly; flex-wrap: wrap;">
+<!-- <div align="center" style="display: flex; justify-content: space-evenly; flex-wrap: wrap;">
   <a href="https://github.com/MHasanBas/chess-game">
     <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MHasanBas&repo=chess-game&theme=radical" />
   </a>
   <a href="https://github.com/MHasanBas/30-Days-Of-React">
     <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MHasanBas&repo=30-Days-Of-React&theme=radical" />
   </a>
-</div>
+</div> -->
+
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/MHasanBas/chess-game">
+        <img
+          src="https://github-stats-extended.vercel.app/api/pin/?username=MHasanBas&repo=chess-game&theme=tokyonight&hide_border=true"
+          width="100%"
+          alt="Chess Game"
+        />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/MHasanBas/30-Days-Of-React">
+        <img
+          src="https://github-stats-extended.vercel.app/api/pin/?username=MHasanBas&repo=30-Days-Of-React&theme=tokyonight&hide_border=true"
+          width="100%"
+          alt="30 Days of React"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
 
 
 
