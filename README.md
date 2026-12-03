@@ -54,7 +54,7 @@ I'm a Frontend Developer passionate about crafting beautiful and efficient web e
 
 ### My Github Stats:
 
-<table>
+<!-- <table>
   <tr>
     <td>
       <img align="center" src="https://github-readme-stats.vercel.app/api?username=MHasanBas&show_icons=true&theme=radical" alt="MHasanBas's GitHub Stats" />
@@ -63,7 +63,29 @@ I'm a Frontend Developer passionate about crafting beautiful and efficient web e
       <img align="center" src="https://streak-stats.demolab.com?user=MHasanBas&theme=radical" />
     </td>
   </tr>
+</table> -->
+
+<h2 align="center">GitHub Statistics</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MHasanBas&theme=github_dark"
+        alt="GitHub Statistics"
+        width="100%"
+      />
+    </td>
+    <td align="center" width="50%">
+      <img
+        src="https://streak-stats.demolab.com?user=MHasanBas&theme=github-dark-blue&hide_border=true"
+        alt="GitHub Streak"
+        width="100%"
+      />
+    </td>
+  </tr>
 </table>
+
 <!-- <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=MHasanBas&theme=radical" alt="GitHub Streak" /></a> -->
 
 
